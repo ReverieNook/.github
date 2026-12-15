@@ -1,14 +1,22 @@
-# ReverieNook
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/369393108?v=4" width="120" alt="ReverieNook">
+</p>
 
-代码、画布与白日梦的小角落
+<h1 align="center">ReverieNook</h1>
 
-ReverieNook 是一个小小的创作窝：写点代码，画点画，收一些做了一半的梦
+<p align="center"><em>代码、画布与白日梦的小角落</em></p>
 
-## 相关项目
+<p align="center">写点代码，画点画，收一些做了一半的梦</p>
 
-- [ReveriePaint](https://github.com/LanRhyme/ReveriePaint)：基于 Krita 核心引擎的 Android 原生数字绘画应用
-- [ReveriePaint 官网](https://github.com/LanRhyme/Website-ReveriePaint)：项目网站
+---
 
-## 成员
+### 相关项目
 
-- [LanRhyme](https://github.com/LanRhyme)
+| 项目 | 简介 |
+| --- | --- |
+| [ReveriePaint](https://github.com/LanRhyme/ReveriePaint) | 基于 Krita 核心引擎的 Android 原生数字绘画应用 |
+| [ReveriePaint 官网](https://github.com/LanRhyme/Website-ReveriePaint) | ReveriePaint 项目网站 |
+
+---
+
+<p align="center"><sub>慢慢来，梦不会跑</sub></p>
