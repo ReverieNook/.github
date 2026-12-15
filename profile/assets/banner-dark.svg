@@ -60,7 +60,8 @@
   <circle class="tw" cx="1006" cy="240" r="2.6" fill="#ffffff" opacity="0.6"/>
   <circle class="tw3" cx="876" cy="150" r="1.8" fill="#ffffff" opacity="0.5"/>
 
-  <text x="84" y="142" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="-0.5">ReverieNook</text>
-  <text x="88" y="188" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#b7b3d8">Android 开发与数字绘画</text>
-  <text x="88" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#77739a" letter-spacing="0.5">github.com/ReverieNook</text>
+  <text x="84" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="-0.5">ReverieNook</text>
+  <text x="88" y="180" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#b7b3d8">A cozy corner crafting</text>
+  <text x="88" y="210" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#b7b3d8">open-source creative tools and <tspan fill="#d9d3ff">whimsical projects</tspan></text>
+  <text x="88" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#77739a" letter-spacing="0.5">github.com/ReverieNook</text>
 </svg>

@@ -2,11 +2,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ReverieNook/.github/main/profile/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ReverieNook/.github/main/profile/assets/banner-light.svg">
-    <img src="https://raw.githubusercontent.com/ReverieNook/.github/main/profile/assets/banner-light.svg" alt="ReverieNook" width="100%">
+    <img src="https://raw.githubusercontent.com/ReverieNook/.github/main/profile/assets/banner-light.svg" alt="ReverieNook — A cozy corner crafting open-source creative tools and whimsical projects" width="100%">
   </picture>
 </p>
-
-ReverieNook 是一个小型的开发与创作组织，关注 Android 应用与数字绘画工具
 
 ---
 
